@@ -1443,10 +1443,12 @@ function dataBR(iso){
 }
 
 // campanha vigente/mais recente de desconto.campanhas[] no formato que a calculadora usa (datas ISO, faixa em dias, regra curta)
-// Devolve TODAS as campanhas (lista); a calculadora escolhe a da data de quem abre: a vigente, senão a próxima, senão a última.
+// Devolve as campanhas vigentes ou futuras (lista); a calculadora escolhe a da data de quem abre: a vigente, senão a próxima.
+// Encerrada sai da calculadora (01/12/2026, Renan): sem campanha ativa ou agendada, a caixa "Campanha pré-aprovada" some.
 function campanhaParaCalculadora(camps){
   const iso = br => br.split('/').reverse().join('-');
-  const l = (camps || []).filter(c => c && c.tabela).map(c => ({nome: c.nome, nomeCurto: c.nomeCurto || '', vigenciaInicio: iso(c.vigenciaInicio), vigenciaFim: iso(c.vigenciaFim),
+  const hoje = new Date().toLocaleDateString('sv-SE'); // AAAA-MM-DD no fuso de quem abre (toISOString seria UTC)
+  const l = (camps || []).filter(c => c && c.tabela && iso(c.vigenciaFim) >= hoje).map(c => ({nome: c.nome, nomeCurto: c.nomeCurto || '', vigenciaInicio: iso(c.vigenciaInicio), vigenciaFim: iso(c.vigenciaFim),
     regras: c.regraCalc || ('Vale para acordo com entrada vencendo em até D+5 da data do acordo e até ' + c.vigenciaFim.slice(0, 5) + '; quebrou, sem nova aprovação. Mora e multa seguem a política.'),
     bandas: c.tabela.map(r => { const n = String(r.faixa).match(/\d+/g) || []; return {diasDe: +n[0], diasAte: n[1] ? +n[1] : 99999999, avista: r.avista, parcelado: r.parcelado, parcelado7a12: r.parcelado7a12 != null ? r.parcelado7a12 : null, encargos: r.encargos != null ? r.encargos : null}; })}));
   return l.length ? l : null;
