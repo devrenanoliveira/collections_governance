@@ -1231,11 +1231,18 @@
         },
         {
           "id": "mapa-metas-anuais",
-          "titulo": "Mapa de Metas Anuais (RASCUNHO)",
-          "descricao": "RASCUNHO em revisão: plano de metas 2027 da cobrança (pesos, meta de prejuízo = Projeção PDD do #KPI congelada em 27/11/2026 com acompanhamento previsto × realizado, teto de custo/IEC por trimestre, internalização e eficiência por faixa). Demais dados de 2026 na posição de 13/10/2026; valores sujeitos a ajuste até o fechamento.",
+          "titulo": "Mapa de Metas Anuais 2027",
+          "descricao": "Plano de metas 2027 da cobrança, fechado em 27/11/2026: pesos, meta de prejuízo = Projeção PDD do #KPI congelada em 27/11/2026 (acompanhada em previsto × realizado), teto de custo/IEC por trimestre, internalização e eficiência por faixa. Demais dados de 2026 na posição de 13/10/2026.",
           "arquivo": "mapa-metas-anuais.html",
           "data": "2026-11-27",
           "destaque": true
+        },
+        {
+          "id": "planejamento-cobranca-2027",
+          "titulo": "Planejamento 2027: principais iniciativas",
+          "descricao": "4 frentes de cobrança (Z-ON Card, Produtos PJ Condor, Empresas do grupo e Produtos da SCD) e 14 iniciativas, com status e registro de mudanças. Fonte: aba Metas 2027 do #KPI; atualizado em 01/12/2026.",
+          "arquivo": "estudo-planejamento-cobranca-2027.html",
+          "data": "2026-12-01"
         },
         {
           "id": "roadmap-cobranca-zon",
