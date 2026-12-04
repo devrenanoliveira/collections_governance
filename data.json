@@ -1064,7 +1064,7 @@
               "Assessoria Decisão": 0,
               "Ciclo Assessoria": 0,
               "Serasa Limpa Nome": 0,
-              "Negativação SPC": 12000,
+              "Negativação SPC": 8125.42,
               "Negativação ACP": 12997.25,
               "A2M (Power BI)": 494,
               "Celcoin - CobranSaaS": 18801.65,
@@ -1080,9 +1080,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 401802.9,
+            "investimentoTotal": 397928.32,
             "recuperacao": 7029390.56,
-            "iec": 5.72
+            "iec": 5.66
           },
           {
             "mes": "Agosto/2026",
