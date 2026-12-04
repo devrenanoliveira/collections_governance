@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-01",
+      "ultimaAtualizacao": "2026-12-04",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -1145,7 +1145,7 @@
               "Assessoria Decisão": 31702.84,
               "Ciclo Assessoria": 4560.44,
               "Serasa Limpa Nome": 0,
-              "Negativação SPC": 12000,
+              "Negativação SPC": 8039.1,
               "Negativação ACP": 18963.4,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18571.99,
@@ -1161,9 +1161,36 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 463939.36,
+            "investimentoTotal": 459978.46,
             "recuperacao": 6982393.1,
-            "iec": 6.64
+            "iec": 6.58
+          },
+          {
+            "mes": "Novembro/2026",
+            "investimentoPorLinha": {
+              "Fácil Assessoria": 323104.44,
+              "Assessoria Decisão": 40866.96,
+              "Ciclo Assessoria": 1388.64,
+              "Serasa Limpa Nome": 0,
+              "Negativação SPC": 10872.88,
+              "Negativação ACP": 0,
+              "A2M (Power BI)": 520,
+              "Celcoin - CobranSaaS": 18571.99,
+              "QL (time)": 42000,
+              "Portal": 0,
+              "Setup SmartNX": 0,
+              "Mensalidade SmartNX": 2427.1,
+              "Consultoria digital SmartNX": 5000,
+              "Mensageria SMS": 0,
+              "Mensageria RCS": 0,
+              "Mensageria E-mail": 0,
+              "Mensageria WhatsApp": 0,
+              "Discador": 0,
+              "Telecom": 0
+            },
+            "investimentoTotal": 444752.01,
+            "recuperacao": 6821081.0,
+            "iec": 6.52
           }
         ]
       },
