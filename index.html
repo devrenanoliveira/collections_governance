@@ -2182,7 +2182,7 @@ function renderFornecedores(){
       <div class="provider-card">
         <div class="provider-name">${c.fornecedor}</div>
         <div class="provider-papel">${c.objeto}</div>
-        <span class="status-pill em_implantacao">${c.etapa} desde ${c.desde}</span>
+        <span class="status-pill ${c.desde ? 'em_implantacao' : 'stand_by'}">${c.etapa}${c.desde ? ' desde ' + c.desde : ''}</span>
       </div>`).join('')}</div>
     <p><a class="recurso-btn" href="${contratos.painel}" target="_blank" rel="noopener">Abrir painel privado ↗</a></p>` : '';
   if(futuro){

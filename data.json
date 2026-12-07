@@ -763,7 +763,7 @@
         ]
       },
       "contratos": {
-        "nota": "Contratos de fornecedores novos em análise. Riscos, valores e cláusulas ficam no painel privado.",
+        "nota": "Fornecedores novos em análise, com a etapa de cada um. Riscos, valores e cláusulas ficam no painel privado.",
         "painel": "https://claude.ai/artifact/T97QD3qho1y2gpT66yDdcD",
         "itens": [
           {
@@ -777,6 +777,21 @@
             "objeto": "Pagamento da cobrança no cartão de crédito",
             "etapa": "Com o jurídico",
             "desde": "12/11/2026"
+          },
+          {
+            "fornecedor": "Monest",
+            "objeto": "PoC de cobrança com IA por voz e WhatsApp",
+            "etapa": "Em análise interna"
+          },
+          {
+            "fornecedor": "CS TEC",
+            "objeto": "PoC de cobrança digital com agentes de IA",
+            "etapa": "Em análise interna"
+          },
+          {
+            "fornecedor": "Corecli",
+            "objeto": "PoC de cobrança com IA por ligação e WhatsApp",
+            "etapa": "Em análise interna"
           }
         ]
       },
