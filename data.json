@@ -762,6 +762,24 @@
           { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Sem histórico próprio ainda: resultado a medir." }
         ]
       },
+      "contratos": {
+        "nota": "Contratos de fornecedores novos em análise. Riscos, valores e cláusulas ficam no painel privado.",
+        "painel": "https://claude.ai/artifact/T97QD3qho1y2gpT66yDdcD",
+        "itens": [
+          {
+            "fornecedor": "CAMEC-SP",
+            "objeto": "Notificação arbitral como reforço da cobrança",
+            "etapa": "Com o jurídico",
+            "desde": "07/12/2026"
+          },
+          {
+            "fornecedor": "Cappta (Quita+)",
+            "objeto": "Pagamento da cobrança no cartão de crédito",
+            "etapa": "Com o jurídico",
+            "desde": "12/11/2026"
+          }
+        ]
+      },
       "fornecedores": [
         {
           "nome": "Decisão",

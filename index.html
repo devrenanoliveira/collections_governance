@@ -430,9 +430,11 @@
   <div class="filter-row" id="fornecedoresToggle">
     <button class="filter-btn active" data-vista="parceiros">Parceiros atuais</button>
     <button class="filter-btn" data-vista="futuro" id="fornecedoresBtnFuturo">Desenho futuro</button>
+    <button class="filter-btn" data-vista="contratos" id="fornecedoresBtnContratos">Contratos novos</button>
   </div>
   <div class="provider-grid" id="fornecedoresGrid"></div>
   <div id="fornecedoresFuturo" style="display:none;"></div>
+  <div id="fornecedoresContratos" style="display:none;"></div>
   <div id="fornecedoresEmpty" style="display:none;"></div>
 </div>
 
@@ -2165,12 +2167,24 @@ function renderFornecedores(){
   const futuro = produto().desenhoFuturo;
   const mostrar = v => {
     document.querySelectorAll('#fornecedoresToggle .filter-btn').forEach(b=>b.classList.toggle('active', b.dataset.vista === v));
-    document.getElementById('fornecedoresGrid').style.display = v === 'futuro' ? 'none' : '';
+    document.getElementById('fornecedoresGrid').style.display = v === 'parceiros' ? '' : 'none';
+    document.getElementById('fornecedoresContratos').style.display = v === 'contratos' ? '' : 'none';
     document.getElementById('fornecedoresFuturo').style.display = v === 'futuro' ? '' : 'none';
   };
   document.querySelectorAll('#fornecedoresToggle .filter-btn').forEach(b=>{ b.onclick = ()=>mostrar(b.dataset.vista); });
   document.getElementById('fornecedoresBtnFuturo').style.display = futuro ? '' : 'none';
   mostrar('parceiros');
+  const contratos = produto().contratos;
+  document.getElementById('fornecedoresBtnContratos').style.display = contratos ? '' : 'none';
+  document.getElementById('fornecedoresContratos').innerHTML = contratos ? `
+    <p class="sec-subtitle">${contratos.nota}</p>
+    <div class="provider-grid">${contratos.itens.map(c=>`
+      <div class="provider-card">
+        <div class="provider-name">${c.fornecedor}</div>
+        <div class="provider-papel">${c.objeto}</div>
+        <span class="status-pill em_implantacao">${c.etapa} desde ${c.desde}</span>
+      </div>`).join('')}</div>
+    <p><a class="recurso-btn" href="${contratos.painel}" target="_blank" rel="noopener">Abrir painel privado ↗</a></p>` : '';
   if(futuro){
     const n = futuro.faixas.length;
     const col = (ini, fim) => `grid-column:${ini + 1} / ${fim + 2};`;
