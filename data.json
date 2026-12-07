@@ -1247,8 +1247,11 @@
         {
           "area": "Crédito",
           "titulo": "Ação de majoração de limite",
-          "inicio": "Data a confirmar (a previsão inicial era entre 16/11 e 23/11/2026)",
-          "itens": []
+          "inicio": "21/11/2026",
+          "itens": [
+            "Passa a ser recorrente, com rodada mensal.",
+            "Próxima rodada: 02/01/2027."
+          ]
         }
       ],
       "acoesOutrasAreasNota": "Acompanhar os indicadores para ver se essas ações tiveram efeito positivo ou negativo na cobrança. São ações de maturação lenta: o efeito não aparece de imediato.",
