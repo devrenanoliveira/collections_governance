@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-04",
+      "ultimaAtualizacao": "2026-12-07",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -1173,7 +1173,7 @@
               "Ciclo Assessoria": 1388.64,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 10872.88,
-              "Negativação ACP": 0,
+              "Negativação ACP": 9949.49,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18571.99,
               "QL (time)": 42000,
@@ -1188,9 +1188,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 444752.01,
+            "investimentoTotal": 454701.5,
             "recuperacao": 6821081.0,
-            "iec": 6.52
+            "iec": 6.66
           }
         ]
       },
