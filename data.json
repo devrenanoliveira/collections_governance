@@ -356,7 +356,7 @@
         "atual": {
           "titulo": "Régua Estrutural — Atual",
           "internaAte": 4,
-          "ferramentasInternas": [],
+          "ferramentasInternas": ["Régua de cobrança digital — SmartNX (desde 26/10/2026)"],
           "assessoriasAtivas": [
             "Fácil",
             "Decisão"
@@ -472,7 +472,7 @@
           "internaAte": 65,
           "internaNota": "A cobrança interna começa de 05 a 15 dias, avança até 30 e vai subindo até 65 dias.",
           "ferramentasInternas": [
-            "Portal de autonegociação — Acordo Online",
+            "Portal de autonegociação (próprio ou parceiro)",
             "Bot de texto via WhatsApp — SmartNX",
             "Régua de cobrança digital — SmartNX",
             "Portal de autonegociação — Serasa Limpa Nome (previsto para atuar nas faixas acima de 65 dias)"
@@ -589,7 +589,7 @@
       },
       "assessorias": {
         "status": "Versão 7.0 — no ar",
-        "pendente": "a política de comissionamento indireto (após a entrada do Serasa Limpa Nome)",
+        "pendente": "a política de comissionamento indireto (após o Serasa Limpa Nome integrado; por enquanto ele opera em modo manual)",
         "objetivo": "Regulamentar a atração, as metas nominais espelhadas, o modelo concorrencial para 2 players (Fácil e Decisão), os rituais de gestão e a matriz dual de ônus e bônus baseada no ciclo de crédito (Pré e Pós-Prejuízo).",
         "metas": "14 Índices de Eficiência individuais (um por faixa de aging) geram, de forma ponderada, uma Meta Geral de Eficiência. Os índices percentuais são convertidos em valores nominais de recuperação esperados (R$) por faixa, cujo somatório define o 'Valor X de Recuperação Total' — a obrigação final de entrega da assessoria no trimestre.",
         "comissaoBase": [
@@ -681,7 +681,7 @@
             { "nome": "Indireto com CPC (últimos 5 dias)", "regra": "recebe um percentual \"X\" da comissão conforme a tabela." },
             { "nome": "Indireto sem CPC (últimos 3 dias)", "regra": "recebe um percentual \"Y\" da comissão conforme a tabela." }
           ],
-          "nota": "Percentuais \"X\" e \"Y\" ainda a definir, quando houver a entrada do Serasa Limpa Nome."
+          "nota": "Percentuais \"X\" e \"Y\" ainda a definir, quando o Serasa Limpa Nome estiver integrado."
         },
         "concorrencial": {
           "numeroPlayers": 2,
@@ -751,9 +751,9 @@
       "desenhoFuturo": {
         "titulo": "Desenho futuro da cobrança por faixa de atraso",
         "descricao": "Quem atua em cada faixa no modelo-alvo. Barra cheia = atuação inicial; barra tracejada = expansão (fase 2). No topo de cada coluna: o share de recuperação, ou seja, quanto da recuperação total vem da faixa, independente de quem atua nela.",
-        "shareRecuperacao": [72.5, 11.18, 7.45, 8.86],
-        "recuperacaoMediaMensal": [4746216, 732206, 488222, 581678],
-        "notaResultado": "Share de recuperação = recuperado da faixa ÷ recuperado total, média simples dos meses fechados Ago e Set/26 (#KPI). Média de R$ 6,55 MM/mês no total. As colunas 66–180 (D a G) e acima de 181 (H a J) agrupam as faixas. É o resultado da faixa, não de um fornecedor específico.",
+        "shareRecuperacao": [73.4, 9.5, 6.9, 10.0],
+        "recuperacaoMediaMensal": [5070602, 657557, 480164, 693412],
+        "notaResultado": "Share de recuperação = recuperado da faixa ÷ recuperado total, média simples dos meses fechados Out e Nov/26 (#KPI). Média de R$ 6,90 MM/mês no total. As colunas 66–180 (D a G) e acima de 181 (H a J) agrupam as faixas. É o resultado da faixa, não de um fornecedor específico.",
         "faixas": ["05 a 30 dias", "31 a 65 dias", "66 a 180 dias", "Acima de 181 dias"],
         "atores": [
           { "nome": "Cobrança interna", "tipo": "Time Z-ON", "cor": "#2563EB", "inicial": [1, 1], "expansao": [2, 2], "obs": "Inicialmente na faixa de 05 a 30 dias, podendo chegar a 65 dias." },
@@ -839,10 +839,10 @@
         {
           "nome": "SmartNX",
           "categoria": "Plataforma digital",
-          "papel": "Plataforma de gerenciamento da régua digital de acionamento de cobrança via WhatsApp (Meta Flows). Implantada no fim de outubro/2026.",
+          "papel": "Plataforma de gerenciamento da régua digital de acionamento de cobrança via WhatsApp (Meta Flows). Implantada em 26/10/2026.",
           "topicos": [
             { "label": "Início do projeto", "valor": "27/08/2026" },
-            { "label": "Em operação desde", "valor": "fim de outubro/2026" },
+            { "label": "Em operação desde", "valor": "26/10/2026" },
             { "label": "Tecnologia", "valor": "Meta Flows (mini app dentro do WhatsApp)" },
             { "label": "Status", "valor": "implantada" }
           ],
@@ -877,7 +877,7 @@
           "topicos": [
             { "label": "Função", "valor": "portal de autonegociação via Serasa (fee de sucesso, comissão retida na fonte)" },
             { "label": "Foco", "valor": "por enquanto, carteira a partir de 181 dias de atraso, só à vista" },
-            { "label": "Status", "valor": "em operação desde 26/11/2026" }
+            { "label": "Status", "valor": "em operação desde 26/11/2026, em modo manual (base inserida manualmente, sem integração)" }
           ],
           "status": "ativo"
         },
@@ -904,7 +904,7 @@
         {
           "nome": "A2M",
           "categoria": "Business Intelligence",
-          "papel": "Licença de Power BI usada para dashboards de cobrança e de outras áreas. Contrato em processo de encerramento (informado em 07/12/2026).",
+          "papel": "Licença de Power BI usada para dashboards de cobrança e de outras áreas. Cancelamento do contrato solicitado; data de encerramento ainda não definida.",
           "status": "em_encerramento"
         }
       ],
