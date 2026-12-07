@@ -798,6 +798,11 @@
             "fornecedor": "Corecli",
             "objeto": "PoC de cobrança com IA por ligação e WhatsApp",
             "etapa": "Em análise interna"
+          },
+          {
+            "fornecedor": "Fintalk",
+            "objeto": "PoC de cobrança com IA no WhatsApp",
+            "etapa": "Em análise interna"
           }
         ]
       },
