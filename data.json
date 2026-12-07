@@ -767,6 +767,12 @@
         "painel": "https://claude.ai/artifact/T97QD3qho1y2gpT66yDdcD",
         "itens": [
           {
+            "fornecedor": "SmartNX",
+            "objeto": "PoC de voz com entrada no WhatsApp na cobrança",
+            "etapa": "Aguardando o fornecedor",
+            "desde": "07/12/2026"
+          },
+          {
             "fornecedor": "CAMEC-SP",
             "objeto": "Notificação arbitral como reforço da cobrança",
             "etapa": "Com o jurídico",
