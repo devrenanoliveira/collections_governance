@@ -839,14 +839,14 @@
         {
           "nome": "SmartNX",
           "categoria": "Plataforma digital",
-          "papel": "Futura plataforma de gerenciamento da régua digital de acionamento de cobrança via WhatsApp (Meta Flows). Kick off do projeto em 27/08/2026, com entrada prevista para novembro/2026.",
+          "papel": "Plataforma de gerenciamento da régua digital de acionamento de cobrança via WhatsApp (Meta Flows). Implantada no fim de outubro/2026.",
           "topicos": [
             { "label": "Início do projeto", "valor": "27/08/2026" },
-            { "label": "Previsão de conclusão", "valor": "novembro/2026" },
+            { "label": "Em operação desde", "valor": "fim de outubro/2026" },
             { "label": "Tecnologia", "valor": "Meta Flows (mini app dentro do WhatsApp)" },
-            { "label": "Status", "valor": "em processo de implantação" }
+            { "label": "Status", "valor": "implantada" }
           ],
-          "status": "em_implantacao"
+          "status": "ativo"
         },
         {
           "nome": "Acordo Online",
@@ -904,8 +904,8 @@
         {
           "nome": "A2M",
           "categoria": "Business Intelligence",
-          "papel": "Licença de Power BI usada para dashboards de cobrança e de outras áreas.",
-          "status": "ativo"
+          "papel": "Licença de Power BI usada para dashboards de cobrança e de outras áreas. Contrato em processo de encerramento (informado em 07/12/2026).",
+          "status": "em_encerramento"
         }
       ],
       "saudeFinanceira": {
