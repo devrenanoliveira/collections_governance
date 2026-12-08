@@ -947,7 +947,7 @@
               "Ciclo Assessoria": 0,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 8467.39,
-              "Negativação ACP": 10662.64,
+              "Negativação ACP": 12016.69,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18000,
               "QL (time)": 31200,
@@ -962,9 +962,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 312719.71,
+            "investimentoTotal": 314073.76,
             "recuperacao": 5321565.4,
-            "iec": 5.88
+            "iec": 5.9
           },
           {
             "mes": "Fevereiro/2026",
@@ -974,7 +974,7 @@
               "Ciclo Assessoria": 0,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 9399.15,
-              "Negativação ACP": 2960.13,
+              "Negativação ACP": 9730.38,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18000,
               "QL (time)": 31200,
@@ -989,9 +989,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 357926.86,
+            "investimentoTotal": 364697.11,
             "recuperacao": 5362390.94,
-            "iec": 6.67
+            "iec": 6.8
           },
           {
             "mes": "Março/2026",
@@ -1001,7 +1001,7 @@
               "Ciclo Assessoria": 33281.83,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 7065,
-              "Negativação ACP": 10271.81,
+              "Negativação ACP": 11918.81,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18000,
               "QL (time)": 31200,
@@ -1016,9 +1016,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 428791.34,
+            "investimentoTotal": 430438.34,
             "recuperacao": 7041602.49,
-            "iec": 6.09
+            "iec": 6.11
           },
           {
             "mes": "Abril/2026",
@@ -1028,7 +1028,7 @@
               "Ciclo Assessoria": 8260.46,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 11904.13,
-              "Negativação ACP": 7845.53,
+              "Negativação ACP": 11544.11,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18000,
               "QL (time)": 31200,
@@ -1043,9 +1043,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 348104.09,
+            "investimentoTotal": 351802.67,
             "recuperacao": 6473973.09,
-            "iec": 5.38
+            "iec": 5.43
           },
           {
             "mes": "Maio/2026",
@@ -1109,7 +1109,7 @@
               "Ciclo Assessoria": 0,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 8125.42,
-              "Negativação ACP": 12997.25,
+              "Negativação ACP": 13004.81,
               "A2M (Power BI)": 494,
               "Celcoin - CobranSaaS": 18801.65,
               "QL (time)": 32000,
@@ -1124,7 +1124,7 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 397928.32,
+            "investimentoTotal": 397935.88,
             "recuperacao": 7029390.56,
             "iec": 5.66
           },
@@ -1136,7 +1136,7 @@
               "Ciclo Assessoria": 2290.8,
               "Serasa Limpa Nome": 0,
               "Negativação SPC": 7796.81,
-              "Negativação ACP": 0,
+              "Negativação ACP": 12750.97,
               "A2M (Power BI)": 520,
               "Celcoin - CobranSaaS": 18571.99,
               "QL (time)": 31200,
@@ -1151,9 +1151,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 383542.8,
+            "investimentoTotal": 396293.77,
             "recuperacao": 6380000,
-            "iec": 6.01
+            "iec": 6.21
           },
           {
             "mes": "Setembro/2026",
