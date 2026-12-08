@@ -465,6 +465,7 @@
     <div class="table-card">
       <div class="table-card-header" style="display:flex;justify-content:space-between;align-items:center;gap:10px;"><strong>Investimento por linha, por mês</strong><span class="saude-nav"><button type="button" class="filter-btn" onclick="saudeRolar(-1)" aria-label="Ver meses anteriores">◀ Anteriores</button> <button type="button" class="filter-btn" onclick="saudeRolar(1)" aria-label="Ver meses seguintes">Seguintes ▶</button></span></div>
       <div class="table-scroll"><table id="tblSaude"></table></div>
+      <div id="saudeOcultas" style="padding:8px 18px;font-size:.72rem;color:var(--ink-muted);"></div>
     </div>
   </div>
   <div id="saudeEmpty" style="display:none;"></div>
@@ -2289,10 +2290,14 @@ function renderSaude(){
   ], v=>'R$ '+(v/1000).toLocaleString('pt-BR',{maximumFractionDigits:0})+'k');
 
   const tdSel = i => i===idxSelecionado ? ' class="mes-sel"' : '';
+  // linhas sem custo em nenhum mês saem da tabela para ela caber na tela (botões, meses e IEC visíveis juntos)
+  const linhasComValor = sf.linhasInvestimento.filter(l => sf.meses.some(m => m.investimentoPorLinha[l]));
+  const ocultas = sf.linhasInvestimento.filter(l => !linhasComValor.includes(l));
+  document.getElementById('saudeOcultas').textContent = ocultas.length ? 'Sem custo em nenhum mês (ocultas): ' + ocultas.join(', ') + '.' : '';
   document.getElementById('tblSaude').innerHTML = `
     <thead><tr><th style="text-align:left">Linha</th>${sf.meses.map((m,i)=>`<th${tdSel(i)}>${mesCurto(m.mes)}</th>`).join('')}</tr></thead>
     <tbody>
-      ${sf.linhasInvestimento.map(linha=>`<tr><td>${linha}</td>${sf.meses.map((m,i)=>`<td${tdSel(i)}>${m.investimentoPorLinha[linha]?brl(m.investimentoPorLinha[linha]):'–'}</td>`).join('')}</tr>`).join('')}
+      ${linhasComValor.map(linha=>`<tr><td>${linha}</td>${sf.meses.map((m,i)=>`<td${tdSel(i)}>${m.investimentoPorLinha[linha]?brl(m.investimentoPorLinha[linha]):'–'}</td>`).join('')}</tr>`).join('')}
       <tr style="font-weight:700;background:#F0F6FF;"><td style="background:#F0F6FF;color:#0F2461">Investimento total</td>${sf.meses.map((m,i)=>`<td${tdSel(i)}>${brl(m.investimentoTotal)}</td>`).join('')}</tr>
       <tr style="font-weight:700;"><td>Recuperação</td>${sf.meses.map((m,i)=>`<td${tdSel(i)}>${brl(m.recuperacao)}</td>`).join('')}</tr>
       <tr style="font-weight:700;color:#2563EB;"><td>IEC</td>${sf.meses.map((m,i)=>`<td${tdSel(i)}>${pct(m.iec)}</td>`).join('')}</tr>
