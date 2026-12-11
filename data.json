@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-08",
+      "ultimaAtualizacao": "2026-12-11",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -837,7 +837,8 @@
             { "label": "Encerramento", "valor": "a partir de 10/11/2026, por decisão da Z-ON depois de conversa com a Ciclo" },
             { "label": "Destino da carteira", "valor": "contratos virados para a Fácil (decidido em 06/11/2026); o share de 5% foi dividido: 2,5% para a Fácil e 2,5% para a Decisão (acima de 181 dias). O que fazer com a base como um todo fica para depois. A Ciclo deixou de ter a carteira em 09/11/2026" },
             { "label": "Atuação", "valor": "faixas de Pós-Prejuízo (181 a 360, 361 a 720 e acima de 720 dias)" },
-            { "label": "Carteira (share)", "valor": "5% acima de 181 dias, até 09/11/2026" }
+            { "label": "Carteira (share)", "valor": "5% acima de 181 dias, até 09/11/2026" },
+            { "label": "Distrato", "valor": "enviado para assinatura em 10/12/2026; aguardando o retorno da Ciclo" }
           ],
           "status": "encerrado"
         },
