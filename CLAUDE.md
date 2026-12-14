@@ -186,3 +186,4 @@ deste arquivo.
 - **Saúde Financeira, tabela mensal (08/12/2026, Renan):** abre rolada no mês selecionado (`saudeMostrarMes()`) e tem os botões Anteriores/Seguintes (`saudeRolar()`). Linhas sem custo em nenhum mês ficam fora da tabela (listadas em `#saudeOcultas`), para ela caber na tela a 100% com os botões visíveis.
 - **08/12/2026:** retorno da SmartNX sobre a PoC de voz; em "Contratos novos" voltou a "Em análise interna". Detalhes só no painel privado.
 - **Distrato da Ciclo (11/12/2026):** enviado para assinatura em 10/12; no card de Fornecedores como aguardando retorno. Quando voltar assinado, atualizar o tópico "Distrato".
+- **SmartNX (14/12/2026):** cronograma da PoC de voz aceito (homologação 15/12, go-live 16/12); em "Contratos novos" como "Em implantação".
