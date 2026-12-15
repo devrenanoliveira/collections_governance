@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estrutura da cobrança Z-ON — quem cobra o quê, por faixa de atraso</title>
+<style>
+:root{--ink:#1a1a1a;--mut:#595959;--azul:#305bab;--azul-c:#659df2;--azul-f:#f0f5fd;--verde:#067429;--verde-f:#eaf9ef;--amar:#af7e04;--amar-f:#fffbed;--verm:#bd0a0a;--verm-f:#fff0f0;--roxo:#6631d7;--roxo-f:#f4f2fd;--w:158px}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Manrope','Noto Sans',Arial,sans-serif;color:var(--ink);background:#fff;padding:24px 28px 48px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.sub{color:var(--mut);font-size:.9rem;margin:0 0 20px}
+h2{font-size:1.25rem;margin:36px 0 2px;display:flex;align-items:center;gap:10px}
+h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
+.leg{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 8px;font-size:.78rem;color:var(--mut)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.scroll{overflow-x:auto;padding-bottom:10px}
+.tl{display:grid;grid-template-columns:repeat(12,var(--w));min-width:calc(var(--w)*12);row-gap:14px}
+/* bandas de quem cobra */
+.band{grid-row:1;border:3px solid var(--azul);border-radius:22px;padding:10px 12px;text-align:center;font-weight:700;font-size:.95rem;margin:0 6px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;background:var(--azul-f)}
+.band.ext{border-color:var(--amar);background:var(--amar-f)}
+.band.poc{border-color:var(--roxo);background:var(--roxo-f);border-style:dashed}
+.band span.t{font-size:.72rem;font-weight:500;color:var(--mut)}
+/* marcos */
+.marco{grid-row:2;border:2px solid var(--ink);border-radius:18px;padding:8px 6px;text-align:center;font-size:.76rem;font-weight:700;margin:0 8px;display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:center}
+.marco.pre{border-color:var(--verm);background:var(--verm-f)}
+.marco em{font-style:normal;font-weight:500;color:var(--mut);font-size:.7rem}
+/* circulos */
+.dot{grid-row:3;position:relative;display:flex;justify-content:center;align-items:center;height:92px}
+.dot:before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--ink)}
+.dot:first-of-type:before{left:50%}
+.dot.last:before{right:50%}
+.dot b{position:relative;z-index:1;width:84px;height:84px;border-radius:50%;background:#fff;border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;font-size:.82rem;line-height:1.1}
+.dot.now b{background:var(--ink);color:#fff}
+/* acoes */
+.act{grid-row:4;border:3px solid var(--azul-c);border-radius:20px;padding:10px 8px;margin:0 8px;text-align:center;font-size:.78rem;font-weight:700;min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.act.ext{border-color:#ffdc4a;background:var(--amar-f)}
+.act.int{background:var(--azul-f)}
+.act.poc{border-color:var(--roxo);border-style:dashed;background:var(--roxo-f)}
+.act small{font-weight:500;color:var(--mut);font-size:.7rem}
+/* logos */
+.logos{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.lg{display:inline-flex;align-items:center;justify-content:center;height:24px;min-width:24px;padding:0 8px;border-radius:12px;font-size:.66rem;font-weight:800;letter-spacing:.2px;color:#fff;white-space:nowrap}
+.lg img{height:20px;max-width:90px;object-fit:contain}
+.lg.has{background:#fff;padding:0 2px;border:0}
+.l-zon{background:#001d80}.l-smartnx{background:#0046cd}.l-facil{background:#0f2461}.l-decisao{background:#1baf7a}
+.l-serasa{background:#7a1fa2}.l-spc{background:#bd0a0a}.l-bvs{background:#d97706}.l-cs{background:#305bab}.l-fintalk{background:#6631d7}.l-monest{background:#067429}
+.nota{font-size:.78rem;color:var(--mut);margin:10px 0 0;max-width:1100px;line-height:1.5}
+.nota b{color:var(--ink)}
+@media print{body{padding:8px}.scroll{overflow:visible}:root{--w:92px}.dot b{width:60px;height:60px;font-size:.62rem}.act{font-size:.58rem;min-height:90px}.marco{font-size:.58rem}}
+</style>
+</head>
+<body>
+<h1>Estrutura da cobrança Z-ON</h1>
+<p class="sub">Quem cobra o quê, por faixa de atraso (dias). Posição de 15/12/2026. Role para o lado para ver todas as faixas.</p>
+<div class="leg">
+<span><i style="background:var(--azul-f);border:2px solid var(--azul-c)"></i>Equipe Z-ON (interno)</span>
+<span><i style="background:var(--amar-f);border:2px solid #ffdc4a"></i>Parceiros externos (assessorias e Serasa)</span>
+<span><i style="background:var(--roxo-f);border:2px dashed var(--roxo)"></i>Em avaliação / PoC</span>
+<span><i style="background:var(--verm-f);border:2px solid var(--verm)"></i>Marco da régua (negativação, bloqueio, cancelamento)</span>
+</div>
+
+<h2>1. Hoje <small>dezembro de 2026</small></h2>
+<div class="scroll"><div class="tl" id="hoje"></div></div>
+<p class="nota"><b>Interno:</b> régua digital da SmartNX desde 26/10. De 05 a 15 dias a rampa do Interno está em 75% e chega a 100% em 28/12; o restante segue na Fácil.
+<b>66 a 180 dias:</b> Fácil 85% e Decisão 15%. <b>181 dias em diante:</b> Fácil 82,5% e Decisão 17,5% (desde 10/11, com a saída da Ciclo).
+<b>Serasa Limpa Nome:</b> parceiro desde 26/11, hoje só acima de 181 dias, só à vista e em modo manual.</p>
+
+<h2>2. Desenho alvo <small>2027, em definição</small></h2>
+<div class="scroll"><div class="tl" id="alvo"></div></div>
+<p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 65 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
+<b>Serasa Limpa Nome:</b> integrado ao CobranSaaS a partir de janeiro/27, à vista e parcelado, acima de 65 dias.
+<b>Acima de 65 dias:</b> Fácil e Decisão, com share revisto por trimestre pelo Perde e Ganha (1ª apuração no fechamento de dezembro; muda em janeiro).
+<b>IA e voz (CS TEC, Fintalk, SmartNX, Monest, Corecli):</b> ainda em avaliação ou PoC; a faixa de cada uma não está definida.</p>
+
+<script>
+// Logos: se existir logos/<id>.png usa a imagem; senão mostra o nome em etiqueta. Basta soltar o arquivo na pasta logos/.
+const NOMES={zon:'Z-ON',smartnx:'SmartNX',facil:'Fácil',decisao:'Decisão',serasa:'Serasa Limpa Nome',spc:'SPC',bvs:'Boa Vista',cs:'CS TEC',fintalk:'Fintalk',monest:'Monest'};
+const lg=ids=>`<span class="logos">${ids.map(i=>`<span class="lg l-${i}" title="${NOMES[i]}"><img src="logos/${i}.png" alt="${NOMES[i]}" onerror="this.parentNode.textContent=this.alt"></span>`).join('')}</span>`;
+// onerror troca a imagem pelo texto; com a imagem presente, tira o fundo colorido
+document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.parentNode.classList.add('has')},true);
+
+const faixas=['Em dia','01 a 04','05 a 15','16 a 30','31 a 64','65 a 90','91 a 120','121 a 150','151 a 180','181 a 360','361 a 720','&gt;721'];
+const cel=(cls,col,span,html,row)=>`<div class="${cls}" style="grid-column:${col}/span ${span}${row?';grid-row:'+row:''}">${html}</div>`;
+
+function monta(el,d){
+  let h='';
+  d.bandas.forEach(b=>h+=cel('band '+(b.t||''),b.c,b.n,`${b.titulo}${b.sub?`<span class="t">${b.sub}</span>`:''}${b.logos?lg(b.logos):''}`));
+  d.marcos.forEach(m=>h+=cel('marco '+(m.t||''),m.c,1,`${m.txt}${m.logos?lg(m.logos):''}${m.sub?`<em>${m.sub}</em>`:''}`));
+  faixas.forEach((f,i)=>h+=cel('dot'+(i===faixas.length-1?' last':''),i+1,1,`<b>${f.replace(' a ','<br>a<br>')}</b>`));
+  d.acoes.forEach((a,i)=>h+=cel('act '+(a.t||''),i+1,1,`${a.txt}${a.sub?`<small>${a.sub}</small>`:''}${a.logos?lg(a.logos):''}`));
+  el.innerHTML=h;
+}
+
+monta(document.getElementById('hoje'),{
+ bandas:[
+  {c:1,n:2,titulo:'Cobrança interna',sub:'Push, app do cartão e régua digital',logos:['zon','smartnx']},
+  {c:3,n:1,titulo:'Rampa 75%',sub:'sobe a 100% em 28/12',t:''},
+  {c:4,n:5,titulo:'Cobrança terceirizada: Fácil',sub:'100% de 16 a 65 dias; 85% de 66 a 180',t:'ext',logos:['facil']},
+  {c:9,n:1,titulo:'+ Decisão',sub:'15%',t:'ext',logos:['decisao']},
+  {c:10,n:3,titulo:'Fácil 82,5% · Decisão 17,5%',sub:'+ Serasa (manual, só à vista)',t:'ext',logos:['facil','decisao','serasa']}
+ ],
+ marcos:[
+  {c:3,txt:'Bloqueio do cartão com 5 dias',t:''},
+  {c:5,txt:'Negativação com 31 dias',logos:['spc'],sub:'Boa Vista aos 41'},
+  {c:6,txt:'Cancelamento do cartão com 65 dias'},
+  {c:10,txt:'Prejuízo a partir de 181',t:'pre'}
+ ],
+ acoes:[
+  {txt:'Push durante 10 dias antes do vencimento',t:'int'},
+  {txt:'Push incentivando o pagamento no app do cartão',t:'int'},
+  {txt:'Interno (rampa) e Fácil',sub:'régua digital SmartNX',t:'int',logos:['smartnx','facil']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil']},
+  {txt:'Acionamento via assessoria',sub:'notificações aos 41, 51 e 64 dias',t:'ext',logos:['facil']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']}
+ ]});
+
+monta(document.getElementById('alvo'),{
+ bandas:[
+  {c:1,n:5,titulo:'Cobrança interna, sem direcionamento para terceirizadas',sub:'a faixa avança até 65 dias; score abaixo de 200 pode seguir para a assessoria',logos:['zon','smartnx']},
+  {c:6,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
+ ],
+ marcos:[
+  {c:3,txt:'Bloqueio do cartão com 5 dias'},
+  {c:4,txt:'Pré-negativação com 16 dias',logos:['spc']},
+  {c:5,txt:'Negativação com 31 dias',logos:['spc'],sub:'Boa Vista aos 41'},
+  {c:6,txt:'Cancelamento do cartão com 65 dias'},
+  {c:10,txt:'Prejuízo a partir de 181',t:'pre'}
+ ],
+ acoes:[
+  {txt:'Push durante 10 dias antes do vencimento',t:'int'},
+  {txt:'Push incentivando o pagamento no app do cartão',t:'int'},
+  {txt:'Interno: push para o portal e aviso de possível negativação',sub:'fecha em dez/26',t:'int',logos:['smartnx']},
+  {txt:'Interno: push para o portal e aviso de possível negativação',sub:'jan/27, semana a semana',t:'int',logos:['smartnx']},
+  {txt:'Interno: nome negativado e iminência de cancelamento',sub:'31–45 em fev; 46–65 em mar/27',t:'int',logos:['smartnx']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
+  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
+ ]});
+// PoC de IA e voz: faixa 3..5 (05 a 64 dias), sob avaliação
+(function(){const t=document.getElementById('alvo');
+ t.insertAdjacentHTML('beforeend',cel('band poc',3,3,'IA e voz em avaliação<span class="t">faixa ainda não definida</span>'+lg(['cs','fintalk','smartnx','monest']),5));
+})();
+</script>
+</body>
+</html>

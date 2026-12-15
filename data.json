@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-14",
+      "ultimaAtualizacao": "2026-12-15",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -264,7 +264,7 @@
           "vigente": {
             "vigenciaInicio": "26/11/2026",
             "titulo": "Política do Serasa Limpa Nome — à vista, a partir de 181 dias",
-            "descricao": "Por enquanto o Serasa atua só na faixa de 181 dias em diante, só à vista, com desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
+            "descricao": "Por enquanto o Serasa atua só na faixa de 181 dias em diante, só à vista e em modo manual; a partir de janeiro/2027 passa a ser integrado ao CobranSaaS e a aceitar também parcelamento. Tem desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
             "faixas": [
               { "diasDe": 181, "diasAte": 240, "desconto": 29 },
               { "diasDe": 241, "diasAte": 300, "desconto": 35 },
@@ -347,6 +347,11 @@
             "descricao": "Fluxograma detalhado do atendimento de cobrança via WhatsApp na régua digital.",
             "url": "fluxo-whatsapp.html"
           },
+        {
+          "label": "Estrutura da cobrança — quem cobra o quê por faixa",
+          "descricao": "Linha do tempo por faixa de atraso, hoje e no desenho alvo de 2027: interno, assessorias, Serasa e marcos da régua.",
+          "url": "estrutura-cobranca.html"
+        },
           {
             "label": "Quadro Miro — Régua Digital",
             "descricao": "Estrutura completa da régua digital, em construção no Miro.",
@@ -589,7 +594,7 @@
       },
       "assessorias": {
         "status": "Versão 7.0 — no ar",
-        "pendente": "a política de comissionamento indireto (após o Serasa Limpa Nome integrado; por enquanto ele opera em modo manual)",
+        "pendente": "a política de comissionamento indireto (após o Serasa Limpa Nome integrado, previsto para janeiro/2027; por enquanto ele opera em modo manual)",
         "objetivo": "Regulamentar a atração, as metas nominais espelhadas, o modelo concorrencial para 2 players (Fácil e Decisão), os rituais de gestão e a matriz dual de ônus e bônus baseada no ciclo de crédito (Pré e Pós-Prejuízo).",
         "metas": "14 Índices de Eficiência individuais (um por faixa de aging) geram, de forma ponderada, uma Meta Geral de Eficiência. Os índices percentuais são convertidos em valores nominais de recuperação esperados (R$) por faixa, cujo somatório define o 'Valor X de Recuperação Total' — a obrigação final de entrega da assessoria no trimestre.",
         "comissaoBase": [
@@ -759,7 +764,7 @@
           { "nome": "Cobrança interna", "tipo": "Time Z-ON", "cor": "#2563EB", "inicial": [1, 1], "expansao": [2, 2], "obs": "Inicialmente na faixa de 05 a 30 dias, podendo chegar a 65 dias." },
           { "nome": "Fácil", "tipo": "Assessoria", "cor": "#0F2461", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
           { "nome": "Decisão", "tipo": "Assessoria", "cor": "#1BAF7A", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
-          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Sem histórico próprio ainda: resultado a medir." }
+          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Integrado ao CobranSaaS e com parcelamento a partir de janeiro/2027. Sem histórico próprio ainda: resultado a medir." }
         ]
       },
       "contratos": {
@@ -879,7 +884,7 @@
         {
           "nome": "Serasa Limpa Nome",
           "categoria": "Portal de autonegociação",
-          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Em operação desde 26/11/2026, por enquanto só na faixa de 181 dias em diante, à vista.",
+          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Em operação desde 26/11/2026, por enquanto só na faixa de 181 dias em diante, à vista e em modo manual. Integrado e com parcelamento a partir de janeiro/2027.",
           "topicos": [
             { "label": "Função", "valor": "portal de autonegociação via Serasa (fee de sucesso, comissão retida na fonte)" },
             { "label": "Foco", "valor": "por enquanto, carteira a partir de 181 dias de atraso, só à vista" },
