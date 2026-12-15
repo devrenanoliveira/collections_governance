@@ -45,6 +45,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 .lg.has{background:#fff;padding:0 2px;border:0}
 .l-zon{background:#001d80}.l-smartnx{background:#0046cd}.l-facil{background:#0f2461}.l-decisao{background:#1baf7a}
 .l-serasa{background:#7a1fa2}.l-spc{background:#bd0a0a}.l-bvs{background:#d97706}.l-cs{background:#305bab}.l-fintalk{background:#6631d7}.l-monest{background:#067429}.l-camec{background:#4a4a4a}
+.ft{font-size:1rem;margin:22px 0 10px}.ferr{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;max-width:1100px}.pill{border:2px solid var(--verm);border-radius:14px;padding:2px 10px;font-size:.68rem;color:var(--ink)}
 .nota{font-size:.78rem;color:var(--mut);margin:10px 0 0;max-width:1100px;line-height:1.5}
 .nota b{color:var(--ink)}
 @media print{body{padding:8px}.scroll{overflow:visible}:root{--w:92px}.dot b{width:60px;height:60px;font-size:.62rem}.act{font-size:.58rem;min-height:90px}.marco{font-size:.58rem}}
@@ -71,7 +72,10 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 <p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 65 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
 <b>Serasa Limpa Nome:</b> integrado ao CobranSaaS a partir de janeiro/27, à vista e parcelado, acima de 65 dias.
 <b>Acima de 65 dias:</b> Fácil e Decisão, com share revisto por trimestre pelo Perde e Ganha (1ª apuração no fechamento de dezembro; muda em janeiro).
-<b>IA e voz (CS TEC, Fintalk, SmartNX, Monest, Corecli):</b> ainda em avaliação ou PoC; a faixa de cada uma não está definida.</p>
+<b>Bot de voz:</b> em homologação / PoC (go-live em 16/12). <b>Ferramentas de IA</b> (CS TEC, Fintalk, Monest, Corecli): ainda a definir; a faixa de cada uma não está definida.</p>
+
+<h3 class="ft">Cobrança interna com uso de ferramentas digitais</h3>
+<div class="ferr" id="ferr"></div>
 
 <script>
 // Logos: se existir logos/<id>.png usa a imagem; senão mostra o nome em etiqueta. Basta soltar o arquivo na pasta logos/.
@@ -148,9 +152,16 @@ monta(document.getElementById('alvo'),{
   {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
   {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
  ]});
-// PoC de IA e voz: faixa 3..5 (05 a 64 dias), sob avaliação
-(function(){const t=document.getElementById('alvo');
- t.insertAdjacentHTML('beforeend',cel('band poc',3,3,'IA e voz em avaliação<span class="t">faixa ainda não definida</span>'+lg(['cs','fintalk','smartnx','monest']),5));
+// Ferramentas digitais da cobrança interna (desenho alvo, como no Miro)
+(function(){
+ const f=[
+  {n:'Portal de autonegociação',s:'próprio ou parceiro',l:[]},
+  {n:'Negociação via WhatsApp Flows',s:'SmartNX',l:['smartnx']},
+  {n:'Régua de cobrança digital',s:'SmartNX, no ar desde 26/10',l:['smartnx']},
+  {n:'Bot de voz',s:'SmartNX, go-live da PoC em 16/12',l:['smartnx'],poc:'Homologação / PoC'},
+  {n:'Ferramentas de IA',s:'CS TEC, Fintalk, Monest e Corecli em avaliação',l:['cs','fintalk','monest'],poc:'A definir'}
+ ];
+ document.getElementById('ferr').innerHTML=f.map(x=>`<div class="act ${x.poc?'poc':'int'}" style="margin:0">${x.poc?`<span class="pill">${x.poc}</span>`:''}${x.n}<small>${x.s}</small>${x.l.length?lg(x.l):''}</div>`).join('');
 })();
 </script>
 </body>
