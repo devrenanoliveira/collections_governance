@@ -44,7 +44,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 .lg img{height:20px;max-width:90px;object-fit:contain}
 .lg.has{background:#fff;padding:0 2px;border:0}
 .l-zon{background:#001d80}.l-smartnx{background:#0046cd}.l-facil{background:#0f2461}.l-decisao{background:#1baf7a}
-.l-serasa{background:#7a1fa2}.l-spc{background:#bd0a0a}.l-bvs{background:#d97706}.l-cs{background:#305bab}.l-fintalk{background:#6631d7}.l-monest{background:#067429}
+.l-serasa{background:#7a1fa2}.l-spc{background:#bd0a0a}.l-bvs{background:#d97706}.l-cs{background:#305bab}.l-fintalk{background:#6631d7}.l-monest{background:#067429}.l-camec{background:#4a4a4a}
 .nota{font-size:.78rem;color:var(--mut);margin:10px 0 0;max-width:1100px;line-height:1.5}
 .nota b{color:var(--ink)}
 @media print{body{padding:8px}.scroll{overflow:visible}:root{--w:92px}.dot b{width:60px;height:60px;font-size:.62rem}.act{font-size:.58rem;min-height:90px}.marco{font-size:.58rem}}
@@ -75,7 +75,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 
 <script>
 // Logos: se existir logos/<id>.png usa a imagem; senão mostra o nome em etiqueta. Basta soltar o arquivo na pasta logos/.
-const NOMES={zon:'Z-ON',smartnx:'SmartNX',facil:'Fácil',decisao:'Decisão',serasa:'Serasa Limpa Nome',spc:'SPC',bvs:'Boa Vista',cs:'CS TEC',fintalk:'Fintalk',monest:'Monest'};
+const NOMES={zon:'Z-ON',smartnx:'SmartNX',facil:'Fácil',decisao:'Decisão',serasa:'Serasa Limpa Nome',spc:'SPC',bvs:'Boa Vista',cs:'CS TEC',fintalk:'Fintalk',monest:'Monest',camec:'CAMEC'};
 const lg=ids=>`<span class="logos">${ids.map(i=>`<span class="lg l-${i}" title="${NOMES[i]}"><img src="logos/${i}.png" alt="${NOMES[i]}" onerror="this.parentNode.textContent=this.alt"></span>`).join('')}</span>`;
 // onerror troca a imagem pelo texto; com a imagem presente, tira o fundo colorido
 document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.parentNode.classList.add('has')},true);
@@ -131,6 +131,7 @@ monta(document.getElementById('alvo'),{
   {c:4,txt:'Pré-negativação com 16 dias',logos:['spc']},
   {c:5,txt:'Negativação com 31 dias',logos:['spc'],sub:'Boa Vista aos 41'},
   {c:6,txt:'Cancelamento do cartão com 65 dias'},
+  {c:9,txt:'Inclusão na CAMEC com 151 dias',logos:['camec'],sub:'evita que o título vire prejuízo (em contratação)'},
   {c:10,txt:'Prejuízo a partir de 181',t:'pre'}
  ],
  acoes:[

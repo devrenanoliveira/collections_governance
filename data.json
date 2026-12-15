@@ -569,6 +569,12 @@
               "responsavel": "Decisão / Fácil / Serasa Limpa Nome"
             },
             {
+              "dias": "151 dias",
+              "acao": "Inclusão na CAMEC (notificação arbitral), para evitar que o título se torne prejuízo. Em contratação",
+              "responsavel": "CAMEC-SP",
+              "marco": true
+            },
+            {
               "dias": "181 dias",
               "acao": "Considerado prejuízo",
               "responsavel": "—",
