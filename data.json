@@ -508,23 +508,23 @@
             },
             {
               "dias": "05 a 15",
-              "acao": "Push para portal + comunicação sobre possível negativação",
+              "acao": "Push e WhatsApp Flows sobre a possível negativação",
               "responsavel": "Interno"
             },
             {
-              "dias": "16 dias",
+              "dias": "15 dias",
               "acao": "Notificação de pré-negativação (SPC)",
               "responsavel": "SPC",
               "marco": true
             },
             {
               "dias": "16 a 30",
-              "acao": "Push para portal + comunicação sobre possível negativação",
+              "acao": "Push e WhatsApp Flows sobre a possível negativação",
               "responsavel": "Interno"
             },
             {
               "dias": "31 dias",
-              "acao": "Negativação (SPC)",
+              "acao": "Negativação (SPC), com 13 dias para registro (a depender do local)",
               "responsavel": "SPC",
               "marco": true
             },
@@ -536,12 +536,12 @@
             },
             {
               "dias": "31 a 45",
-              "acao": "Push para portal + comunicação de nome negativado",
+              "acao": "Push e WhatsApp Flows sobre a negativação do nome",
               "responsavel": "Interno"
             },
             {
               "dias": "46 a 64",
-              "acao": "Push para portal + comunicação da iminência de cancelamento",
+              "acao": "Push e WhatsApp Flows sobre a iminência do cancelamento do cartão",
               "responsavel": "Interno"
             },
             {

@@ -15,7 +15,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 .leg{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 8px;font-size:.78rem;color:var(--mut)}
 .leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-2px}
 .scroll{overflow-x:auto;padding-bottom:10px}
-.tl{display:grid;grid-template-columns:repeat(12,var(--w));min-width:calc(var(--w)*12);row-gap:14px}
+.tl{display:grid;grid-template-columns:repeat(var(--n,12),var(--w));min-width:calc(var(--w)*var(--n,12));row-gap:14px}
 /* bandas de quem cobra */
 .band{grid-row:1;border:3px solid var(--azul);border-radius:22px;padding:10px 12px;text-align:center;font-weight:700;font-size:.95rem;margin:0 6px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;background:var(--azul-f)}
 .band.ext{border-color:var(--amar);background:var(--amar-f)}
@@ -69,7 +69,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 
 <h2>2. Desenho alvo <small>2027, em definição</small></h2>
 <div class="scroll"><div class="tl" id="alvo"></div></div>
-<p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 65 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
+<p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 64 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
 <b>Serasa Limpa Nome:</b> integrado ao CobranSaaS a partir de janeiro/27, à vista e parcelado, acima de 65 dias.
 <b>Acima de 65 dias:</b> Fácil e Decisão, com share revisto por trimestre pelo Perde e Ganha (1ª apuração no fechamento de dezembro; muda em janeiro).
 <b>Bot de voz:</b> em homologação / PoC (go-live em 16/12). <b>Ferramentas de IA</b> (CS TEC, Fintalk, Monest, Corecli): ainda a definir; a faixa de cada uma não está definida.</p>
@@ -84,13 +84,15 @@ const lg=ids=>`<span class="logos">${ids.map(i=>`<span class="lg l-${i}" title="
 // onerror troca a imagem pelo texto; com a imagem presente, tira o fundo colorido
 document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.parentNode.classList.add('has')},true);
 
-const faixas=['Em dia','01 a 04','05 a 15','16 a 30','31 a 64','65 a 90','91 a 120','121 a 150','151 a 180','181 a 360','361 a 720','&gt;721'];
+const F12=['Em dia','01 a 04','05 a 15','16 a 30','31 a 64','65 a 90','91 a 120','121 a 150','151 a 180','181 a 360','361 a 720','&gt;721'];
+const F13=['Em dia','01 a 04','05 a 15','16 a 30','31 a 45','46 a 64','65 a 90','91 a 120','121 a 150','151 a 180','181 a 360','361 a 720','&gt;721'];
 const cel=(cls,col,span,html,row)=>`<div class="${cls}" style="grid-column:${col}/span ${span}${row?';grid-row:'+row:''}">${html}</div>`;
 
-function monta(el,d){
+function monta(el,d,faixas){
+  el.style.setProperty('--n',faixas.length);
   let h='';
   d.bandas.forEach(b=>h+=cel('band '+(b.t||''),b.c,b.n,`${b.titulo}${b.sub?`<span class="t">${b.sub}</span>`:''}${b.logos?lg(b.logos):''}`));
-  d.marcos.forEach(m=>h+=cel('marco '+(m.t||''),m.c,1,`${m.txt}${m.logos?lg(m.logos):''}${m.sub?`<em>${m.sub}</em>`:''}`));
+  d.marcos.forEach(m=>h+=cel('marco '+(m.t||''),m.c,1,`${m.txt}${m.logos?lg(m.logos):''}${m.sub?`<em>${m.sub}</em>`:''}${m.extra||''}`));
   faixas.forEach((f,i)=>h+=cel('dot'+(i===faixas.length-1?' last':''),i+1,1,`<b>${f.replace(' a ','<br>a<br>')}</b>`));
   d.acoes.forEach((a,i)=>h+=cel('act '+(a.t||''),i+1,1,`${a.txt}${a.sub?`<small>${a.sub}</small>`:''}${a.logos?lg(a.logos):''}`));
   el.innerHTML=h;
@@ -123,35 +125,30 @@ monta(document.getElementById('hoje'),{
   {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
   {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
   {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']}
- ]});
+ ]},F12);
 
 monta(document.getElementById('alvo'),{
  bandas:[
-  {c:1,n:5,titulo:'Cobrança interna, sem direcionamento para terceirizadas',sub:'a faixa avança até 65 dias; score abaixo de 200 pode seguir para a assessoria',logos:['zon','smartnx']},
-  {c:6,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
+  {c:1,n:6,titulo:'Cobrança interna com uso de ferramentas digitais',sub:'ferramentas no quadro abaixo',logos:['zon','smartnx']},
+  {c:7,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
  ],
  marcos:[
   {c:3,txt:'Bloqueio do cartão com 5 dias'},
-  {c:4,txt:'Pré-negativação com 16 dias',logos:['spc']},
-  {c:5,txt:'Negativação com 31 dias',logos:['spc'],sub:'Boa Vista aos 41'},
-  {c:6,txt:'Cancelamento do cartão com 65 dias'},
-  {c:9,txt:'Inclusão na CAMEC com 151 dias',logos:['camec'],sub:'evita que o título vire prejuízo (em contratação)'},
-  {c:10,txt:'Prejuízo a partir de 181',t:'pre'}
+  {c:4,txt:'Notificação de pré-negativação com 15 dias',logos:['spc']},
+  {c:5,txt:'Negativação com 31 dias',logos:['spc'],sub:'13 dias para registro (a depender do local)',extra:'<hr style="width:80%;border:0;border-top:1px solid #b0b0b0;margin:4px 0">Negativação com 41 dias'+lg(['bvs'])},
+  {c:7,txt:'Cancelamento do cartão com 65 dias'},
+  {c:10,txt:'Inclusão na CAMEC com 151 dias',logos:['camec'],sub:'evita que o título vire prejuízo (em contratação)'},
+  {c:11,txt:'Prejuízo a partir de 181',t:'pre'}
  ],
  acoes:[
   {txt:'Push durante 10 dias antes do vencimento',t:'int'},
   {txt:'Push incentivando o pagamento no app do cartão',t:'int'},
-  {txt:'Interno: push para o portal e aviso de possível negativação',sub:'fecha em dez/26',t:'int',logos:['smartnx']},
-  {txt:'Interno: push para o portal e aviso de possível negativação',sub:'jan/27, semana a semana',t:'int',logos:['smartnx']},
-  {txt:'Interno: nome negativado e iminência de cancelamento',sub:'31–45 em fev; 46–65 em mar/27',t:'int',logos:['smartnx']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria, com Serasa integrado',sub:'à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
- ]});
+  {txt:'Push e WhatsApp Flows sobre a possível negativação',sub:'fecha em dez/26',t:'int',logos:['smartnx']},
+  {txt:'Push e WhatsApp Flows sobre a possível negativação',sub:'jan/27, semana a semana',t:'int',logos:['smartnx']},
+  {txt:'Push e WhatsApp Flows sobre a negativação do nome',sub:'fev/27',t:'int',logos:['smartnx']},
+  {txt:'Push e WhatsApp Flows sobre a iminência do cancelamento do cartão',sub:'mar/27',t:'int',logos:['smartnx']},
+  ...Array(7).fill({txt:'Comunicação via assessoria de cobrança',t:'ext',logos:['facil','decisao','serasa']})
+ ]},F13);
 // Ferramentas digitais da cobrança interna (desenho alvo, como no Miro)
 (function(){
  const f=[
