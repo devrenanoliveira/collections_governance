@@ -129,7 +129,7 @@ monta(document.getElementById('hoje'),{
 
 monta(document.getElementById('alvo'),{
  bandas:[
-  {c:1,n:6,titulo:'Cobrança interna com uso de ferramentas digitais',sub:'ferramentas no quadro abaixo',logos:['zon','smartnx']},
+  {c:1,n:6,titulo:'Cobrança interna com uso de ferramentas digitais',sub:['Portal de autonegociação','WhatsApp Flows','Régua digital'].join(' · ')+'<br>'+[['Bot de voz · Homologação / PoC',['smartnx']],['Ferramentas de IA · a definir',['cs','fintalk','monest']]].map(([n,l])=>`<span style="display:inline-block;border:2px dashed var(--roxo);background:var(--roxo-f);border-radius:10px;padding:4px 10px;margin:6px 4px 0">${n} ${lg(l)}</span>`).join(''),logos:['zon','smartnx']},
   {c:7,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
  ],
  marcos:[
