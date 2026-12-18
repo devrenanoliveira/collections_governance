@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-15",
+      "ultimaAtualizacao": "2026-12-18",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -260,11 +260,11 @@
         "politicaVigente": {
           "vigenciaInicio": "2026-11-02","nome":"Política nova","descricao":"16 faixas. Piso (aprovação automática) por nº de parcelas: 2x a 6x e 7x a 12x; em 65–120 dias o desconto concentra-se nos encargos. Teto (exceção): à vista pela tabela conservadora; no parcelado, exceção à vista × margem × aperto personalizado (os campos de parâmetros avançados).","bandas":[{"diasDe":5,"diasAte":30,"pisoVista":0.0,"pisoParc":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"excVista":0.0,"mora":0,"multa":0,"moraExc":30,"multaExc":50},{"diasDe":31,"diasAte":60,"pisoVista":0.0,"pisoParc":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"excVista":0.0,"mora":0,"multa":0,"moraExc":50,"multaExc":80},{"diasDe":61,"diasAte":64,"pisoVista":0.0,"pisoParc":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"excVista":0.0,"mora":0,"multa":0,"moraExc":60,"multaExc":90},{"diasDe":65,"diasAte":90,"pisoVista":0.0,"pisoParc":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"excVista":5.0,"mora":50,"multa":50,"moraExc":100,"multaExc":100},{"diasDe":91,"diasAte":120,"pisoVista":5.0,"pisoParc":[2.5,2.5,2.5,2.5,2.5,2.0,2.0,2.0,2.0,2.0,2.0],"excVista":15.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":121,"diasAte":150,"pisoVista":20.0,"pisoParc":[14.0,14.0,14.0,14.0,14.0,11.0,11.0,11.0,11.0,11.0,11.0],"excVista":30.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":151,"diasAte":180,"pisoVista":25.0,"pisoParc":[18.0,18.0,18.0,18.0,18.0,14.5,14.5,14.5,14.5,14.5,14.5],"excVista":40.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":181,"diasAte":240,"pisoVista":40.0,"pisoParc":[25.0,25.0,25.0,25.0,25.0,20.0,20.0,20.0,20.0,20.0,20.0],"excVista":57.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":241,"diasAte":300,"pisoVista":45.0,"pisoParc":[30.0,30.0,30.0,30.0,30.0,24.0,24.0,24.0,24.0,24.0,24.0],"excVista":66.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":301,"diasAte":360,"pisoVista":50.0,"pisoParc":[35.0,35.0,35.0,35.0,35.0,28.0,28.0,28.0,28.0,28.0,28.0],"excVista":74.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":361,"diasAte":540,"pisoVista":60.0,"pisoParc":[45.0,45.0,45.0,45.0,45.0,36.0,36.0,36.0,36.0,36.0,36.0],"excVista":78.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":541,"diasAte":720,"pisoVista":65.0,"pisoParc":[50.0,50.0,50.0,50.0,50.0,40.0,40.0,40.0,40.0,40.0,40.0],"excVista":82.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":721,"diasAte":1080,"pisoVista":70.0,"pisoParc":[55.0,55.0,55.0,55.0,55.0,44.0,44.0,44.0,44.0,44.0,44.0],"excVista":83.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":1081,"diasAte":1440,"pisoVista":75.0,"pisoParc":[60.0,60.0,60.0,60.0,60.0,48.0,48.0,48.0,48.0,48.0,48.0],"excVista":85.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":1441,"diasAte":1800,"pisoVista":80.0,"pisoParc":[70.0,70.0,70.0,70.0,70.0,56.0,56.0,56.0,56.0,56.0,56.0],"excVista":87.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100},{"diasDe":1801,"diasAte":99999999,"pisoVista":90.0,"pisoParc":[85.0,85.0,85.0,85.0,85.0,68.0,68.0,68.0,68.0,68.0,68.0],"excVista":90.0,"mora":100,"multa":100,"moraExc":100,"multaExc":100}]},
         "serasaLimpaNome": {
-          "status": "Parceiro em operação desde 26/11/2026 — faixa 181+, à vista",
+          "status": "Modelo integrado desde 18/12/2026 — cobra em paralelo às assessorias (05–30, 151–180 e 721+)",
           "vigente": {
             "vigenciaInicio": "26/11/2026",
             "titulo": "Política do Serasa Limpa Nome — à vista, a partir de 181 dias",
-            "descricao": "Por enquanto o Serasa atua só na faixa de 181 dias em diante, só à vista e em modo manual; a partir de janeiro/2027 passa a ser integrado ao CobranSaaS e a aceitar também parcelamento. Tem desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
+            "descricao": "Desde 18/12/2026 o Serasa opera no modelo integrado, cobrando a carteira em paralelo às assessorias (os mesmos clientes rodam nos dois lugares): de 05 a 15 e de 16 a 30 dias junto com a Fácil, de 151 a 180 dias (Fácil e Decisão) e em 100% da carteira de 721 dias em diante. A tendência é, a partir de janeiro/2027, entrar em 100% da carteira, em paralelo às assessorias e ao interno. A tabela abaixo (181+, à vista) foi definida no modo manual e ainda não foi revista para as novas faixas nem para o parcelamento. Tem desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
             "faixas": [
               { "diasDe": 181, "diasAte": 240, "desconto": 29 },
               { "diasDe": 241, "diasAte": 300, "desconto": 35 },
@@ -364,7 +364,8 @@
           "ferramentasInternas": ["Régua de cobrança digital — SmartNX (desde 26/10/2026)"],
           "assessoriasAtivas": [
             "Fácil",
-            "Decisão"
+            "Decisão",
+            "Serasa Limpa Nome (em paralelo, desde 18/12/2026: 05–30, 151–180 e 721+)"
           ],
           "etapas": [
             {
@@ -602,7 +603,7 @@
       },
       "assessorias": {
         "status": "Versão 7.0 — no ar",
-        "pendente": "a política de comissionamento indireto (após o Serasa Limpa Nome integrado, previsto para janeiro/2027; por enquanto ele opera em modo manual)",
+        "pendente": "a política de comissionamento indireto (com o Serasa Limpa Nome já integrado desde 18/12/2026, cobrando em paralelo às assessorias)",
         "objetivo": "Regulamentar a atração, as metas nominais espelhadas, o modelo concorrencial para 2 players (Fácil e Decisão), os rituais de gestão e a matriz dual de ônus e bônus baseada no ciclo de crédito (Pré e Pós-Prejuízo).",
         "metas": "14 Índices de Eficiência individuais (um por faixa de aging) geram, de forma ponderada, uma Meta Geral de Eficiência. Os índices percentuais são convertidos em valores nominais de recuperação esperados (R$) por faixa, cujo somatório define o 'Valor X de Recuperação Total' — a obrigação final de entrega da assessoria no trimestre.",
         "comissaoBase": [
@@ -772,7 +773,7 @@
           { "nome": "Cobrança interna", "tipo": "Time Z-ON", "cor": "#2563EB", "inicial": [1, 1], "expansao": [2, 2], "obs": "Inicialmente na faixa de 05 a 30 dias, podendo chegar a 65 dias." },
           { "nome": "Fácil", "tipo": "Assessoria", "cor": "#0F2461", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
           { "nome": "Decisão", "tipo": "Assessoria", "cor": "#1BAF7A", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
-          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Integrado ao CobranSaaS e com parcelamento a partir de janeiro/2027. Sem histórico próprio ainda: resultado a medir." }
+          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Integrado desde 18/12/2026 e, a partir de janeiro/2027, a tendência é cobrir 100% da carteira, em paralelo às assessorias. Sem histórico próprio ainda: resultado a medir." }
         ]
       },
       "contratos": {
@@ -892,11 +893,11 @@
         {
           "nome": "Serasa Limpa Nome",
           "categoria": "Portal de autonegociação",
-          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Em operação desde 26/11/2026, por enquanto só na faixa de 181 dias em diante, à vista e em modo manual. Integrado e com parcelamento a partir de janeiro/2027.",
+          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Parceiro desde 26/11/2026 (modo manual, 181+, à vista); desde 18/12/2026 no modelo integrado, cobrando em paralelo às assessorias. Tendência: 100% da carteira em janeiro/2027.",
           "topicos": [
             { "label": "Função", "valor": "portal de autonegociação via Serasa (fee de sucesso, comissão retida na fonte)" },
-            { "label": "Foco", "valor": "por enquanto, carteira a partir de 181 dias de atraso, só à vista" },
-            { "label": "Status", "valor": "em operação desde 26/11/2026, em modo manual (base inserida manualmente, sem integração)" }
+            { "label": "Foco", "valor": "em paralelo às assessorias (mesmos clientes nos dois lugares): 05 a 15 e 16 a 30 dias (com a Fácil), 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante" },
+            { "label": "Status", "valor": "modelo integrado desde 18/12/2026 (parceiro desde 26/11/2026, antes em modo manual); tendência de entrar em 100% da carteira em janeiro/2027, em paralelo às assessorias e ao interno" }
           ],
           "status": "ativo"
         },

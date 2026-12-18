@@ -65,12 +65,12 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 <div class="scroll"><div class="tl" id="hoje"></div></div>
 <p class="nota"><b>Interno:</b> régua digital da SmartNX desde 26/10. De 05 a 15 dias a rampa do Interno está em 75% e chega a 100% em 28/12; o restante segue na Fácil.
 <b>66 a 180 dias:</b> Fácil 85% e Decisão 15%. <b>181 dias em diante:</b> Fácil 82,5% e Decisão 17,5% (desde 10/11, com a saída da Ciclo).
-<b>Serasa Limpa Nome:</b> parceiro desde 26/11, hoje só acima de 181 dias, só à vista e em modo manual.</p>
+<b>Serasa Limpa Nome:</b> parceiro desde 26/11; no modelo integrado desde 18/12, cobrando em paralelo às assessorias (os mesmos clientes rodam nos dois lugares): 05 a 15 e 16 a 30 dias junto com a Fácil, 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante.</p>
 
 <h2>2. Desenho alvo <small>2027, em definição</small></h2>
 <div class="scroll"><div class="tl" id="alvo"></div></div>
 <p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 64 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
-<b>Serasa Limpa Nome:</b> integrado ao CobranSaaS a partir de janeiro/27, à vista e parcelado, acima de 65 dias.
+<b>Serasa Limpa Nome:</b> integrado desde 18/12/26; a tendência é entrar em 100% da carteira a partir de janeiro/27, em paralelo às assessorias e ao interno (ainda não é decisão fechada).
 <b>Acima de 65 dias:</b> Fácil e Decisão, com share revisto por trimestre pelo Perde e Ganha (1ª apuração no fechamento de dezembro; muda em janeiro).
 <b>Bot de voz:</b> em homologação / PoC (go-live em 16/12). <b>Ferramentas de IA</b> (CS TEC, Fintalk, Monest, Corecli): ainda a definir; a faixa de cada uma não está definida.</p>
 
@@ -104,7 +104,7 @@ monta(document.getElementById('hoje'),{
   {c:3,n:1,titulo:'Rampa 75%',sub:'sobe a 100% em 28/12',t:''},
   {c:4,n:5,titulo:'Cobrança terceirizada: Fácil',sub:'100% de 16 a 65 dias; 85% de 66 a 180',t:'ext',logos:['facil']},
   {c:9,n:1,titulo:'+ Decisão',sub:'15%',t:'ext',logos:['decisao']},
-  {c:10,n:3,titulo:'Fácil 82,5% · Decisão 17,5%',sub:'+ Serasa (manual, só à vista)',t:'ext',logos:['facil','decisao','serasa']}
+  {c:10,n:3,titulo:'Fácil 82,5% · Decisão 17,5%',sub:'+ Serasa em 100% acima de 721',t:'ext',logos:['facil','decisao','serasa']}
  ],
  marcos:[
   {c:3,txt:'Bloqueio do cartão com 5 dias',t:''},
@@ -115,22 +115,22 @@ monta(document.getElementById('hoje'),{
  acoes:[
   {txt:'Push durante 10 dias antes do vencimento',t:'int'},
   {txt:'Push incentivando o pagamento no app do cartão',t:'int'},
-  {txt:'Interno (rampa) e Fácil',sub:'régua digital SmartNX',t:'int',logos:['smartnx','facil']},
-  {txt:'Acionamento via assessoria',t:'ext',logos:['facil']},
+  {txt:'Interno (rampa), Fácil e Serasa',sub:'régua digital SmartNX',t:'int',logos:['smartnx','facil','serasa']},
+  {txt:'Acionamento via assessoria e Serasa',t:'ext',logos:['facil','serasa']},
   {txt:'Acionamento via assessoria',sub:'notificações aos 41, 51 e 64 dias',t:'ext',logos:['facil']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Assessoria e Serasa',t:'ext',logos:['facil','decisao','serasa']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
-  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']},
-  {txt:'Assessoria e Serasa',sub:'Serasa: manual, só à vista',t:'ext',logos:['facil','decisao','serasa']}
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
+  {txt:'Assessoria e Serasa',sub:'Serasa em 100% da carteira',t:'ext',logos:['facil','decisao','serasa']}
  ]},F12);
 
 monta(document.getElementById('alvo'),{
  bandas:[
   {c:1,n:6,titulo:'Cobrança interna com uso de ferramentas digitais',sub:['Portal de autonegociação','WhatsApp Flows','Régua digital'].join(' · ')+'<br>'+[['Bot de voz · Homologação / PoC',['smartnx']],['Ferramentas de IA · a definir',['cs','fintalk','monest']]].map(([n,l])=>`<span style="display:inline-block;border:2px dashed var(--roxo);background:var(--roxo-f);border-radius:10px;padding:4px 10px;margin:6px 4px 0">${n} ${lg(l)}</span>`).join(''),logos:['zon','smartnx']},
-  {c:7,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, à vista e parcelado',t:'ext',logos:['facil','decisao','serasa']}
+  {c:7,n:7,titulo:'Cobrança terceirizada',sub:'Fácil e Decisão, share revisto por trimestre; Serasa integrado, em paralelo',t:'ext',logos:['facil','decisao','serasa']}
  ],
  marcos:[
   {c:3,txt:'Bloqueio do cartão com 5 dias'},
