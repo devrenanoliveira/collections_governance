@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-18",
+      "ultimaAtualizacao": "2026-12-21",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -945,7 +945,7 @@
           "Portal",
           "Setup SmartNX",
           "Mensalidade SmartNX",
-          "Consultoria digital SmartNX",
+          "Consultoria digital SmartNX", "Franquia MiniApp SmartNX",
           "Mensageria SMS",
           "Mensageria RCS",
           "Mensageria E-mail",
@@ -970,6 +970,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -997,6 +998,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1024,6 +1026,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1051,6 +1054,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1078,6 +1082,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1105,6 +1110,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1132,6 +1138,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1159,6 +1166,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1186,6 +1194,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 0,
               "Consultoria digital SmartNX": 0,
+              "Franquia MiniApp SmartNX": 0,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1213,6 +1222,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 2427.1,
               "Consultoria digital SmartNX": 5000,
+              "Franquia MiniApp SmartNX": 3000,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1220,9 +1230,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 459978.46,
+            "investimentoTotal": 462978.46,
             "recuperacao": 6982393.1,
-            "iec": 6.58
+            "iec": 6.63
           },
           {
             "mes": "Novembro/2026",
@@ -1240,6 +1250,7 @@
               "Setup SmartNX": 0,
               "Mensalidade SmartNX": 2427.1,
               "Consultoria digital SmartNX": 5000,
+              "Franquia MiniApp SmartNX": 12540,
               "Mensageria SMS": 0,
               "Mensageria RCS": 0,
               "Mensageria E-mail": 0,
@@ -1247,9 +1258,9 @@
               "Discador": 0,
               "Telecom": 0
             },
-            "investimentoTotal": 454701.5,
+            "investimentoTotal": 467241.5,
             "recuperacao": 6821081.0,
-            "iec": 6.66
+            "iec": 6.84
           }
         ]
       },
