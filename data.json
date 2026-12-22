@@ -264,7 +264,7 @@
           "vigente": {
             "vigenciaInicio": "26/11/2026",
             "titulo": "Política do Serasa Limpa Nome — à vista, a partir de 181 dias",
-            "descricao": "Desde 18/12/2026 o Serasa opera no modelo integrado e, só neste mês (dezembro/2026), cobra a carteira em paralelo às assessorias (os mesmos clientes rodam nos dois lugares): de 05 a 15 e de 16 a 30 dias junto com a Fácil, de 151 a 180 dias (Fácil e Decisão) e em 100% da carteira de 721 dias em diante. A tendência é, a partir de janeiro/2027, entrar em 100% da carteira, em paralelo às assessorias e ao interno. A tabela abaixo (181+, à vista) foi definida no modo manual e ainda não foi revista para as novas faixas nem para o parcelamento. Tem desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
+            "descricao": "Desde 18/12/2026 o Serasa opera no modelo integrado e, só neste mês (dezembro/2026), cobra a carteira em paralelo às assessorias (os mesmos clientes rodam nos dois lugares): de 05 a 15 e de 16 a 30 dias junto com a Fácil, de 151 a 180 dias (Fácil e Decisão) e em 100% da carteira de 721 dias em diante. A partir de 23/12/2026, deixa de cobrar a carteira abaixo de 65 dias (saem as faixas 05 a 30) e segue em 151 a 180 e 721+. A tendência é, a partir de janeiro/2027, cobrir 100% da carteira acima de 65 dias, em paralelo às assessorias. A tabela abaixo (181+, à vista) foi definida no modo manual e ainda não foi revista para as novas faixas nem para o parcelamento. Tem desconto próprio nas faixas longas (diferente da tradução do piso da política interna). Percentual único sobre o valor total atualizado da dívida.",
             "faixas": [
               { "diasDe": 181, "diasAte": 240, "desconto": 29 },
               { "diasDe": 241, "diasAte": 300, "desconto": 35 },
@@ -365,7 +365,7 @@
           "assessoriasAtivas": [
             "Fácil",
             "Decisão",
-            "Serasa Limpa Nome (em paralelo, desde 18/12/2026: 05–30, 151–180 e 721+)"
+            "Serasa Limpa Nome (em paralelo: 151–180 e 721+; abaixo de 65 dias fora desde 23/12/2026)"
           ],
           "etapas": [
             {
@@ -773,7 +773,7 @@
           { "nome": "Cobrança interna", "tipo": "Time Z-ON", "cor": "#2563EB", "inicial": [1, 1], "expansao": [2, 2], "obs": "Inicialmente na faixa de 05 a 30 dias, podendo chegar a 65 dias." },
           { "nome": "Fácil", "tipo": "Assessoria", "cor": "#0F2461", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
           { "nome": "Decisão", "tipo": "Assessoria", "cor": "#1BAF7A", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias." },
-          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Integrado desde 18/12/2026 e, a partir de janeiro/2027, a tendência é cobrir 100% da carteira, em paralelo às assessorias. Sem histórico próprio ainda: resultado a medir." }
+          { "nome": "Serasa Limpa Nome", "tipo": "Plataforma de renegociação", "cor": "#D97706", "inicial": [3, 4], "expansao": null, "obs": "Atua acima de 65 dias, por ser a maior vitrine de renegociação do país. Integrado desde 18/12/2026 e, a partir de janeiro/2027, a tendência é cobrir 100% da carteira acima de 65 dias, em paralelo às assessorias. Sem histórico próprio ainda: resultado a medir." }
         ]
       },
       "contratos": {
@@ -894,11 +894,11 @@
         {
           "nome": "Serasa Limpa Nome",
           "categoria": "Portal de autonegociação",
-          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Parceiro desde 26/11/2026 (modo manual, 181+, à vista); desde 18/12/2026 no modelo integrado, cobrando em paralelo às assessorias. Tendência: 100% da carteira em janeiro/2027.",
+          "papel": "Portal de autonegociação via Serasa, por fee de sucesso (comissão retida na fonte). Parceiro desde 26/11/2026 (modo manual, 181+, à vista); desde 18/12/2026 no modelo integrado, cobrando em paralelo às assessorias. Desde 23/12/2026, só acima de 65 dias. Tendência: 100% da carteira acima de 65 dias em janeiro/2027.",
           "topicos": [
             { "label": "Função", "valor": "portal de autonegociação via Serasa (fee de sucesso, comissão retida na fonte)" },
-            { "label": "Foco", "valor": "em dezembro/2026, em paralelo às assessorias (mesmos clientes nos dois lugares): 05 a 15 e 16 a 30 dias (com a Fácil), 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante" },
-            { "label": "Status", "valor": "modelo integrado desde 18/12/2026 (parceiro desde 26/11/2026, antes em modo manual); escopo acima vale só para dezembro/2026 (181 a 720 dias ficam de fora); tendência de entrar em 100% da carteira em janeiro/2027, em paralelo às assessorias e ao interno" }
+            { "label": "Foco", "valor": "em dezembro/2026, em paralelo às assessorias (mesmos clientes nos dois lugares): 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante; desde 23/12/2026 não cobra abaixo de 65 dias (até 22/12 cobrava também 05 a 30, com a Fácil)" },
+            { "label": "Status", "valor": "modelo integrado desde 18/12/2026 (parceiro desde 26/11/2026, antes em modo manual); escopo acima vale só para dezembro/2026 (181 a 720 dias ficam de fora); tendência de entrar em 100% da carteira acima de 65 dias em janeiro/2027, em paralelo às assessorias" }
           ],
           "status": "ativo"
         },

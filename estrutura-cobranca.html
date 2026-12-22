@@ -53,7 +53,7 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 </head>
 <body>
 <h1>Estrutura da cobrança Z-ON</h1>
-<p class="sub">Quem cobra o quê, por faixa de atraso (dias). Posição de 15/12/2026. Role para o lado para ver todas as faixas.</p>
+<p class="sub">Quem cobra o quê, por faixa de atraso (dias). Posição de 23/12/2026. Role para o lado para ver todas as faixas.</p>
 <div class="leg">
 <span><i style="background:var(--azul-f);border:2px solid var(--azul-c)"></i>Equipe Z-ON (interno)</span>
 <span><i style="background:var(--amar-f);border:2px solid #ffdc4a"></i>Parceiros externos (assessorias e Serasa)</span>
@@ -65,12 +65,12 @@ h2 small{font-size:.8rem;font-weight:500;color:var(--mut)}
 <div class="scroll"><div class="tl" id="hoje"></div></div>
 <p class="nota"><b>Interno:</b> régua digital da SmartNX desde 26/10. De 05 a 15 dias a rampa do Interno está em 75% e chega a 100% em 28/12; o restante segue na Fácil.
 <b>66 a 180 dias:</b> Fácil 85% e Decisão 15%. <b>181 dias em diante:</b> Fácil 82,5% e Decisão 17,5% (desde 10/11, com a saída da Ciclo).
-<b>Serasa Limpa Nome:</b> parceiro desde 26/11; no modelo integrado desde 18/12, cobrando em paralelo às assessorias (os mesmos clientes rodam nos dois lugares); só em dezembro, nas faixas 05 a 15 e 16 a 30 dias (junto com a Fácil), 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante; 181 a 720 dias ficam de fora de propósito.</p>
+<b>Serasa Limpa Nome:</b> parceiro desde 26/11; no modelo integrado desde 18/12, cobrando em paralelo às assessorias (os mesmos clientes rodam nos dois lugares); só em dezembro, nas faixas 151 a 180 dias (Fácil e Decisão) e 100% da carteira de 721 dias em diante; 181 a 720 dias ficam de fora de propósito. Desde 23/12 não cobra abaixo de 65 dias (até 22/12 cobrava também 05 a 30, junto com a Fácil).</p>
 
 <h2>2. Desenho alvo <small>2027, em definição</small></h2>
 <div class="scroll"><div class="tl" id="alvo"></div></div>
 <p class="nota"><b>Interno</b> avança por faixa: 05 a 15 dias fecha em dezembro/26; 16 a 30 em janeiro/27 (semana a semana); 31 a 45 em fevereiro; 46 a 64 em março. Provável (ainda não é decisão fechada): só <b>score de fatura abaixo de 200</b> segue para assessoria, a Fácil se não houver outro parceiro.
-<b>Serasa Limpa Nome:</b> integrado desde 18/12/26; a tendência é entrar em 100% da carteira a partir de janeiro/27, em paralelo às assessorias e ao interno (ainda não é decisão fechada).
+<b>Serasa Limpa Nome:</b> integrado desde 18/12/26; a tendência é entrar em 100% da carteira acima de 65 dias a partir de janeiro/27, em paralelo às assessorias (ainda não é decisão fechada).
 <b>Acima de 65 dias:</b> Fácil e Decisão, com share revisto por trimestre pelo Perde e Ganha (1ª apuração no fechamento de dezembro; muda em janeiro).
 <b>Bot de voz:</b> em homologação / PoC (go-live em 16/12). <b>Ferramentas de IA</b> (CS TEC, Fintalk, Monest, Corecli): ainda a definir; a faixa de cada uma não está definida.</p>
 
@@ -115,8 +115,8 @@ monta(document.getElementById('hoje'),{
  acoes:[
   {txt:'Push durante 10 dias antes do vencimento',t:'int'},
   {txt:'Push incentivando o pagamento no app do cartão',t:'int'},
-  {txt:'Interno (rampa), Fácil e Serasa',sub:'régua digital SmartNX',t:'int',logos:['smartnx','facil','serasa']},
-  {txt:'Acionamento via assessoria e Serasa',t:'ext',logos:['facil','serasa']},
+  {txt:'Interno (rampa) e Fácil',sub:'régua digital SmartNX',t:'int',logos:['smartnx','facil']},
+  {txt:'Acionamento via assessoria',t:'ext',logos:['facil']},
   {txt:'Acionamento via assessoria',sub:'notificações aos 41, 51 e 64 dias',t:'ext',logos:['facil']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
   {txt:'Acionamento via assessoria',t:'ext',logos:['facil','decisao']},
