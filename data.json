@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-21",
+      "ultimaAtualizacao": "2026-12-22",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -838,7 +838,8 @@
           "papel": "Assessoria de cobrança terceirizada.",
           "topicos": [
             { "label": "Atuação", "valor": "desde 05 dias de atraso" },
-            { "label": "Carteira (share)", "valor": "100% na faixa 05–65 dias, 85% na faixa 66–180 dias, 82,5% acima de 181 dias (a partir de 10/11/2026; de 01/10 a 09/11: 80% acima de 181)" }
+            { "label": "Carteira (share)", "valor": "100% na faixa 05–65 dias, 85% na faixa 66–180 dias, 82,5% acima de 181 dias (a partir de 10/11/2026; de 01/10 a 09/11: 80% acima de 181)" },
+            {"label": "Juros do parcelamento", "valor": "desde 22/12/2026 pode negociar os juros no parcelamento de fatura e no financiamento de saldo futuro + fatura"}
           ],
           "status": "ativo"
         },
