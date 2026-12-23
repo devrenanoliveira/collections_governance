@@ -1303,13 +1303,6 @@
           "data": "2026-08-25"
         },
         {
-          "id": "meta-perdas-2027",
-          "titulo": "Meta de Recuperação de Perdas 2027",
-          "descricao": "Confronto entre a meta do diretor para recuperação de perdas (Pós-Prejuízo, faixas H–J) e uma projeção construída a partir do histórico real de pagamento (2025–2026), para embasar a meta de PLR de 2027.",
-          "arquivo": "estudo-meta-perdas-2027.html",
-          "data": "2026-08-25"
-        },
-        {
           "id": "comissao-assessorias-set26",
           "titulo": "Estudo Comissão das Assessorias",
           "descricao": "Variação mês a mês da comissão das assessorias (abas Ago→Set, Set→Out e Out→Nov/26: volume, composição por faixa, alíquota e bônus) e o faturamento da Fácil de Jan/26 a Dez/27 com a internalização da faixa 05–65 dias, sem e com a reação já medida nas faixas acima de 65 dias. Artefato Claude, aberto em nova aba: os valores em R$ ficam fora do repositório público.",
@@ -1333,7 +1326,7 @@
         {
           "id": "mapa-metas-anuais",
           "titulo": "Mapa de Metas Anuais",
-          "descricao": "Metas anuais da cobrança. Aba Metas 2027: recuperação de prejuízo, teto de IEC, eficiência geral e economia da internalização, na revisão de 21/12/2026 (mesma da aba Metas anuais do #KPI). Aba Rascunho das Metas 2027: o plano fechado em 27/11/2026.",
+          "descricao": "Metas anuais da cobrança. Aba Metas 2027: recuperação de prejuízo, teto de IEC, eficiência geral e economia da internalização, na revisão de 21/12/2026 (mesma da aba Metas anuais do #KPI). Aba Rascunho das Metas 2027: o plano fechado em 27/11/2026. Aba Estudo de Recuperação de Perdas 2027 (não considerar).",
           "arquivo": "mapa-metas-anuais.html",
           "data": "2026-12-23",
           "destaque": true

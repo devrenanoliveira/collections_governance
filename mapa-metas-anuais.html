@@ -21,6 +21,7 @@ h1{font-size:30px;margin:6px 0 0}
 .data-table th{background:#14202b;color:#fff;white-space:nowrap}
 .data-table td{white-space:nowrap}
 .chart-title{font-weight:700}
+iframe[hidden]{display:none}
 iframe{width:100%;border:0;min-height:80vh}
 </style>
 </head>
@@ -30,9 +31,11 @@ iframe{width:100%;border:0;min-height:80vh}
 <div class="filter-row" id="abas" style="margin-bottom:16px">
 <button class="filter-btn active" data-aba="m27-revisao">Metas 2027</button>
 <button class="filter-btn" data-aba="rascunho">Rascunho das Metas 2027</button>
+<button class="filter-btn" data-aba="perdas">Estudo de Recuperação de Perdas 2027 (não considerar)</button>
 </div>
 <div id="m27-revisao"></div>
 <iframe id="rascunho" title="Rascunho das Metas 2027" data-src="mapa-metas-rascunho.html" hidden></iframe>
+<iframe id="perdas" title="Estudo de Recuperação de Perdas 2027 (não considerar)" data-src="estudo-meta-perdas-2027.html" hidden></iframe>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
 <script>
@@ -176,14 +179,15 @@ function _m27RenderRevisao() {
 
 
 _m27RenderRevisao();
-const fr = document.getElementById('rascunho');
-const ajusta = () => { if (!fr.hidden && fr.contentDocument) fr.style.height = fr.contentDocument.documentElement.scrollHeight + 'px'; };
-fr.addEventListener('load', ajusta);
+const frs = [...document.querySelectorAll('iframe')];
+const ajusta = () => frs.forEach(f => { if (!f.hidden && f.contentDocument) f.style.height = f.contentDocument.documentElement.scrollHeight + 'px'; });
+frs.forEach(f => f.addEventListener('load', ajusta));
 window.addEventListener('resize', ajusta);
 document.querySelectorAll('#abas button').forEach(b => b.onclick = () => {
   document.querySelectorAll('#abas button').forEach(x => x.classList.toggle('active', x === b));
-  ['m27-revisao', 'rascunho'].forEach(id => document.getElementById(id).hidden = id !== b.dataset.aba);
-  if (!fr.hidden && !fr.getAttribute('src')) fr.src = fr.dataset.src; else ajusta();
+  ['m27-revisao', 'rascunho', 'perdas'].forEach(id => document.getElementById(id).hidden = id !== b.dataset.aba);
+  frs.forEach(f => { if (!f.hidden && !f.getAttribute('src')) f.src = f.dataset.src; });
+  ajusta();
 });
 </script>
 </body>
