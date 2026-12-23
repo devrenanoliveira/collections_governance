@@ -1690,6 +1690,13 @@
           "descricao": "Sete movimentos para a cobrança da carteira Condor PJ: da régua atual para a desejada, mais capacity, negativação, boleto padronizado, acordo via Matera, régua digital com a SmartNX e número próprio.",
           "arquivo": "estudo-plano-acao-condorpj.html",
           "data": "2026-11-11"
+        },
+        {
+          "id": "vaga-cobranca-ativa-pj",
+          "titulo": "Vaga de cobrança ativa PJ",
+          "descricao": "Proposta de um novo recurso para cobrança ativa da carteira PJ: recuperação, carteira em atraso, modelos de remuneração, simulador, metas e riscos. Abre no painel privado.",
+          "url": "https://claude.ai/artifact/2LX1Uc7unSsUq9jYSUVsRY",
+          "data": "2026-12-23"
         }
       ],
       "historicoSerasa": {
