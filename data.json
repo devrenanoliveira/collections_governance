@@ -4,7 +4,7 @@
   "produtos": {
     "zon": {
       "nome": "Z-ON",
-      "ultimaAtualizacao": "2026-12-22",
+      "ultimaAtualizacao": "2026-12-23",
       "desconto": {
         "descricaoFluxo": "A assessoria sobe a solicitação de proposta via CRM de cobrança (CobranSaaS). Alguém do time Z-ON avalia e aprova usando a Calculadora de Negociação como base, comparando o desconto pedido pelo cliente com o piso e a exceção (teto) da política vigente, para o número de dias em atraso informado.",
         "legendas": {
@@ -1332,10 +1332,10 @@
         },
         {
           "id": "mapa-metas-anuais",
-          "titulo": "Mapa de Metas Anuais 2027",
-          "descricao": "Plano de metas 2027 da cobrança, fechado em 27/11/2026: pesos, meta de prejuízo = Projeção PDD do #KPI congelada em 27/11/2026 (acompanhada em previsto × realizado), teto de custo/IEC por trimestre, internalização e eficiência por faixa. Demais dados de 2026 na posição de 13/10/2026.",
+          "titulo": "Mapa de Metas Anuais",
+          "descricao": "Metas anuais da cobrança. Aba Metas 2027: recuperação de prejuízo, teto de IEC, eficiência geral e economia da internalização, na revisão de 21/12/2026 (mesma da aba Metas anuais do #KPI). Aba Rascunho das Metas 2027: o plano fechado em 27/11/2026.",
           "arquivo": "mapa-metas-anuais.html",
-          "data": "2026-11-27",
+          "data": "2026-12-23",
           "destaque": true
         },
         {
